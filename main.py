@@ -9,7 +9,7 @@ import os
 LINE = (
     "Toast soft bun; griddle thin salted 45g beef patty, "
     "melt American cheese on it, stack on ketchup, mustard, "
-    "diced onion, two pickles; crown, press, eat juicy-hot."
+    "diced onion, two pickles; crown, press, eat hot."
 )
 
 
